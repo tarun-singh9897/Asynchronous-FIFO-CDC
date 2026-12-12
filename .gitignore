@@ -1,0 +1,38 @@
+# OpenROAD generated files
+/orfs/logs/
+/orfs/objects/
+/orfs/results/
+
+# Local backups
+/backups/
+
+# Simulation build outputs
+/simulation/*.vvp
+/simulation/*.out
+
+# Generated waveform files
+/waveforms/*.vcd
+
+# Temporary files
+*.tmp
+*.bak
+*~
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+
+# Experimental and backup testbenches
+/tb/*backup*.sv
+/tb/*failed*.sv
+
+# Previous SDC experiments
+/orfs/designs/sky130hd/async_fifo/constraint.sdc.before_*
+
+# Generated simulation executables and logs
+/simulation/*
+
+# Generated OpenROAD logs and reports
+/orfs/*.log
+/orfs/reports/
