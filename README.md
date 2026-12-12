@@ -114,6 +114,32 @@ using OpenROAD and the Sky130HD platform.
 | Write Clock Fmax | 301.397 MHz |
 | Final GDS Size | 924 KB |
 
+## Visual Results
+
+### Final Layout
+
+![Final FIFO Layout](docs/images/klayout_final_gds.png)
+
+### GTKWave Simulation
+
+![FIFO Stress Test Waveform](docs/images/gtkwave_fifo_stress.png)
+
+### OpenROAD Physical Design
+
+| Placement | Routing |
+|---|---|
+| ![Placement](docs/images/final_placement.webp) | ![Routing](docs/images/final_routing.webp) |
+
+### Additional Physical Design Views
+
+| Overall Layout | Congestion |
+|---|---|
+| ![Overall Layout](docs/images/final_all.webp) | ![Congestion](docs/images/final_congestion.webp) |
+
+| IR Drop | Critical Timing Path |
+|---|---|
+| ![IR Drop](docs/images/final_ir_drop.webp) | ![Critical Path](docs/images/final_worst_path.webp) |
+
 ## Tools and Technologies
 
 - SystemVerilog — RTL design.
