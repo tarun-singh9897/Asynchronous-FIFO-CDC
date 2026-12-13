@@ -116,29 +116,13 @@ using OpenROAD and the Sky130HD platform.
 
 ## Visual Results
 
-### Final Layout
+### Final FIFO Layout — KLayout
 
-![Final FIFO Layout](docs/images/klayout_final_gds.png)
+![Actual FIFO GDS Layout](docs/images/klayout_async_fifo_final_gds.png)
 
-### GTKWave Simulation
+### FIFO Simulation Waveform — GTKWave
 
-![FIFO Stress Test Waveform](docs/images/gtkwave_fifo_stress.png)
-
-### OpenROAD Physical Design
-
-| Placement | Routing |
-|---|---|
-| ![Placement](docs/images/final_placement.webp) | ![Routing](docs/images/final_routing.webp) |
-
-### Additional Physical Design Views
-
-| Overall Layout | Congestion |
-|---|---|
-| ![Overall Layout](docs/images/final_all.webp) | ![Congestion](docs/images/final_congestion.webp) |
-
-| IR Drop | Critical Timing Path |
-|---|---|
-| ![IR Drop](docs/images/final_ir_drop.webp) | ![Critical Path](docs/images/final_worst_path.webp) |
+![Actual FIFO Stress Test Waveform](docs/images/gtkwave_async_fifo_stress.png)
 
 ## Tools and Technologies
 
