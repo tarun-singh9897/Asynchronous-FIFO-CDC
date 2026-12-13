@@ -116,13 +116,21 @@ using OpenROAD and the Sky130HD platform.
 
 ## Visual Results
 
-### Final FIFO Layout — KLayout
+### GTKWave — FIFO Simulation Waveforms
 
-![Actual FIFO GDS Layout](docs/images/klayout_async_fifo_final_gds.png)
+![GTKWave Stress Test](docs/images/gtkwave_async_fifo_stress.png)
 
-### FIFO Simulation Waveform — GTKWave
+![GTKWave Screenshot 2](docs/images/gtkwave_async_fifo_stress1.png)
 
-![Actual FIFO Stress Test Waveform](docs/images/gtkwave_async_fifo_stress.png)
+![GTKWave Screenshot 3](docs/images/gtkwave_async_fifo_stress2.png)
+
+### KLayout — Final FIFO GDS Layout
+
+![KLayout Final GDS](docs/images/klayout_async_fifo_final_gds.png)
+
+![KLayout Screenshot 2](docs/images/klayout_async_fifo_final_gds1.png)
+
+![KLayout Screenshot 3](docs/images/klayout_async_fifo_final_gds2.png)
 
 ## Tools and Technologies
 
