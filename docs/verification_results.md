@@ -104,8 +104,8 @@ the reset synchronizer refactoring.
 
 | Regression Metric | Result |
 |---|---:|
-| Total tests | 7 |
-| Passed | 7 |
+| Total tests | 11 |
+| Passed | 11 |
 | Failed | 0 |
 | Overall result | ALL TESTS PASSED |
 
@@ -117,7 +117,7 @@ The final regression completed successfully.
 
 ## 8. Verification Limitations
 
-The simulation regression passed all seven included tests.
+The simulation regression passed all eleven tests in the comprehensive regression.
 However, simulation success alone does not establish
 complete CDC signoff or silicon-level reliability.
 
@@ -135,7 +135,7 @@ are recommended before treating the design as production-ready.
 
 ## 9. Conclusion
 
-The asynchronous FIFO passed its complete seven-test
+The asynchronous FIFO passed its complete eleven-test
 functional regression.
 
 The verification covered basic operation, boundary

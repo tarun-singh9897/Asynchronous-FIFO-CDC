@@ -161,8 +161,9 @@ The design was implemented using the Sky130HD platform
 with the OpenROAD RTL-to-GDSII flow.
 
 Both clock domains were constrained independently:
-- Write clock period: 10 ns.
-- Read clock period: 14 ns.
+- Physical implementation write clock period: 10 ns.
+- Physical implementation read clock period: 10 ns.
+- Functional simulation uses independent 10 ns and 14 ns clocks.
 
 Representative synchronizer stage-one to stage-two
 setup and hold paths were checked.

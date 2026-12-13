@@ -34,8 +34,10 @@ Sky130HD standard-cell platform.
 | Data Width | 8 bits |
 | FIFO Depth | 16 entries |
 | Pointer Width | 5 bits |
-| Write Clock | 10 ns period |
-| Read Clock | 14 ns period |
+| Simulation Write Clock | 10 ns period |
+| Simulation Read Clock | 14 ns period |
+| Physical Implementation Write Clock | 10 ns period |
+| Physical Implementation Read Clock | 10 ns period |
 | Technology | SkyWater Sky130HD |
 | Physical Design Flow | OpenROAD Flow Scripts |
 
@@ -87,8 +89,8 @@ Verification included:
 
 | Metric | Result |
 |---|---:|
-| Total Tests | 7 |
-| Passed | 7 |
+| Total Tests | 11 |
+| Passed | 11 |
 | Failed | 0 |
 | Final Status | PASS |
 
@@ -153,7 +155,7 @@ Detailed project documentation is available here:
 
 ## Implementation Notes and Limitations
 
-- Functional regression passed all seven included tests.
+- Functional regression passed all eleven comprehensive regression tests.
 - Final detailed routing reported zero routing violations.
 - Pointer-crossing timing constraints produced STA warnings.
 - Complete CDC signoff has not been established.
@@ -173,8 +175,8 @@ production-ready.
 
 ## Project Status
 
-RTL Design: Completed  
-Functional Verification: Passed (7/7 tests)  
-RTL-to-GDSII: Completed  
-CDC Signoff: Pending Further Validation  
+RTL Design: Completed
+Functional Verification: Passed (11/11 tests)
+RTL-to-GDSII: Completed
+CDC Signoff: Pending Further Validation
 Power Analysis: Preliminary

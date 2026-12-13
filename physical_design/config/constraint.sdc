@@ -5,7 +5,7 @@ current_design async_fifo
 # =====================================================
 
 create_clock -name wr_clk -period 10.0 [get_ports wr_clk]
-create_clock -name rd_clk -period 14.0 [get_ports rd_clk]
+create_clock -name rd_clk -period 10.0 [get_ports rd_clk]
 
 # =====================================================
 # 2. I/O timing assumptions

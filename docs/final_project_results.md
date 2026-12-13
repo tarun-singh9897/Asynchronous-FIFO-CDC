@@ -41,7 +41,7 @@ The FIFO consists of the following main blocks:
 | FIFO depth | 16 entries |
 | Pointer width | 5 bits |
 | Write clock period used in constraints | 10 ns |
-| Read clock period used in constraints | 14 ns |
+| Read clock period used in constraints | 10 ns |
 | Target technology | Sky130HD |
 
 ### 2.2 Clock Domain Crossing
@@ -78,20 +78,24 @@ testbenches.
 
 The completed regression included the following tests:
 
-| Test | Result |
-|---|---|
-| Basic FIFO operation | PASS |
-| FIFO full condition | PASS |
-| Pointer wraparound | PASS |
-| Simultaneous read and write | PASS |
-| Reset behavior | PASS |
-| Randomized scoreboard test | PASS |
-| Randomized stress test | PASS |
+| Testbench | Verification objective | Result |
+|---|---|---|
+| async_fifo_tb | Basic FIFO operation | PASS |
+| async_fifo_full_tb | FIFO full condition | PASS |
+| async_fifo_wrap_tb | Pointer wraparound | PASS |
+| async_fifo_simultaneous_tb | Simultaneous read and write | PASS |
+| async_fifo_reset_tb | Reset behavior | PASS |
+| async_fifo_random_tb | Randomized transactions | PASS |
+| async_fifo_random_v2_tb | Extended randomized transactions | PASS |
+| async_fifo_coverage_tb | Functional coverage | PASS |
+| async_fifo_boundary_tb | Boundary conditions | PASS |
+| async_fifo_assert_tb | Assertion checks | PASS |
+| async_fifo_random_multiseed_tb | Multi-seed randomized testing | PASS |
 
 ### 3.1 Regression Summary
 
-- Total tests: 7
-- Passed: 7
+- Total tests: 11
+- Passed: 11
 - Failed: 0
 
 **Final functional regression result: ALL TESTS PASSED**
@@ -267,7 +271,7 @@ The project successfully demonstrates:
 | Project component | Status |
 |---|---|
 | RTL design | Completed |
-| Functional regression | Passed: 7/7 |
+| Functional regression | Passed: 11/11 |
 | Reset synchronization | Implemented and tested |
 | Synthesis | Completed |
 | Placement | Completed |
@@ -284,7 +288,7 @@ An asynchronous FIFO with Gray-coded pointer synchronization
 and independent reset synchronization was implemented and
 functionally verified.
 
-All seven tests in the completed regression passed.
+All eleven tests in the completed regression passed.
 
 The design completed the RTL-to-GDSII physical implementation
 flow using the Sky130HD platform. The final implementation
