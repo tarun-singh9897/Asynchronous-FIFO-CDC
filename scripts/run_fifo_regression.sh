@@ -3,7 +3,7 @@
 set -u
 set -o pipefail
 
-PROJECT_DIR="$HOME/Async_FIFO_Tanisha"
+PROJECT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.." && pwd)"
 cd "$PROJECT_DIR" || exit 1
 
 SIM_DIR="simulation"
